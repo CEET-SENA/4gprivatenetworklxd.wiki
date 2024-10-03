@@ -45,3 +45,19 @@ lxc exec ubuntu-vm -- bash
 ```shell
 lxc image list
 ```
+## ampliar la dimension del disco duro del LXD
+
+```shell
+df -lh
+root@ubuntu-vm:~# df -lh
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       9.6G  9.2G  323M  97% /
+tmpfs           488M     0  488M   0% /dev/shm
+tmpfs           196M  620K  195M   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs            50M   12M   39M  24% /run/lxd_agent
+/dev/sda15      105M  6.1M   99M   6% /boot/efi
+```
+```shell
+growpart /dev/sda   15
+```
