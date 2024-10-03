@@ -7,7 +7,7 @@
       </a>
     </td>
     <td style="border-collapse: collapse; border: none; vertical-align: center;">
-      <b><font size = "5">Instalacion de redes 4G 5G</font></b>
+      <b><font size = "5">Instalacion red 4G 5G privada en LXD</font></b>
     </td>
   </tr>
 </table>
