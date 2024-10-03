@@ -24,3 +24,11 @@ Para la instlacion de LXD debemos ejecutar los siguiente comandos:
 ```shell
 snap install lxd
 ```
+## Correr LXD
+```shell
+lxd init
+```
+## Instalar el sistema operativo
+```shell
+lxc launch ubuntu:22.04 ubuntu-container --vm
+```
