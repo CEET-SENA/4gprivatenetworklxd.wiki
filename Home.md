@@ -32,3 +32,16 @@ lxd init
 ```shell
 lxc launch ubuntu:22.04 ubuntu-container --vm
 ```
+## Ejecutar el sistema operativo ubuntu
+```shell
+lxc exec ubuntu-vm -- bash
+
+```
+## Revisar las redes que utiliza LXD
+
+## Revisar los volumenes 
+
+## Revisar las imagenes
+```shell
+lxc image list
+```
