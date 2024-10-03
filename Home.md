@@ -61,3 +61,19 @@ tmpfs            50M   12M   39M  24% /run/lxd_agent
 ```shell
 growpart /dev/sda   15
 ```
+## Habilitar ip estatica asignada desde el router al cual se conecta el host
+```shell
+nano /etc/netplan/99_config.yaml
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    eth0:
+      addresses:
+        - 192.168.23.1/24
+      routes:
+        - to: default
+          via: 192.168.23.1
+      nameservers:
+          addresses: [8.8.8.8, 8.8.4.4]
+```
