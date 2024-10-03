@@ -15,3 +15,8 @@
 # Author
 **Luis Felipe Ariza Vesga** (larizav@sena.edu.co)
 # Descripción
+Esa espacio esta dedicado a explicar la instalacion del software necesario para la implementacion de la red celular 4g privada utilizando LXD. Esta herramienta soporta ambas cosas, conectividad a traves de red local mediante la creacion de un bridge y la conectividad por USB.
+
+## Instalacion de LXD
+Para la instlacion de LXD debemos ejecutar los siguiente comandos:
+
