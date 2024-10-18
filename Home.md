@@ -60,6 +60,7 @@ tmpfs            50M   12M   39M  24% /run/lxd_agent
 ```
 ```shell
 growpart /dev/sda   15
+lxc config device override ubuntu-vm root size=200GiB
 ```
 ## Habilitar ip estatica asignada desde el router al cual se conecta el host
 Para habilitar una IP estatica en nuestra maquina virtual, debemos ingresar a ella utilizando el comando lxc exec ubuntu-vm -- bash. Una vez adentro de la maquina virtual, se procede a configurar la Ip a traves de netplan.
