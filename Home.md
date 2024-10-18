@@ -79,3 +79,16 @@ network:
       nameservers:
           addresses: [8.8.8.8, 8.8.4.4]
 ```
+## Habilitar usb en LXD
+En el host ejecutar el siguiente comando
+```shell
+lsusb
+Bus 002 Device 005: ID 2500:0020 Ettus Research LLC USRP B210
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 005: ID 0bda:818b Realtek Semiconductor Corp. RTL8192EU 802.11b/g/n WLAN Adapter
+Bus 001 Device 003: ID 0d3d:0040 Tangtop Technology Co., Ltd PS/2 Adapter
+Bus 001 Device 004: ID 04b3:4010 IBM Corp. XClarity Controller
+Bus 001 Device 002: ID 2a4b:0400 EMULEX Corporation Pilot4 Integrated Hub
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+
+```
