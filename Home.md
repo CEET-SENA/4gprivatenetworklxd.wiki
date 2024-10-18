@@ -45,7 +45,7 @@ lxc exec ubuntu-vm -- bash
 ```shell
 lxc image list
 ```
-## ampliar la dimension del disco duro del LXD
+## Ampliar la dimension del disco duro del LXD
 
 ```shell
 df -lh
