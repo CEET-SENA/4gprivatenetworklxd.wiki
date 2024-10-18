@@ -93,3 +93,7 @@ Bus 001 Device 002: ID 2a4b:0400 EMULEX Corporation Pilot4 Integrated Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 ```
+Una vez determinamos nuestro usb objetivo, en este caso sera el puerto usb que controla la USRP de Ettus Research
+```shell
+lxc config device add ubuntu-vm flashdrive usb vendorid=2500 productid=0020
+```
