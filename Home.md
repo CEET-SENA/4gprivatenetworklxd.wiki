@@ -70,9 +70,9 @@ network:
   version: 2
   renderer: networkd
   ethernets:
-    eth0:
+    enp5s0:
       addresses:
-        - 192.168.23.1/24
+        - 192.168.23.20/24
       routes:
         - to: default
           via: 192.168.23.1
