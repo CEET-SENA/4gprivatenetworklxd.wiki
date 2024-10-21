@@ -30,7 +30,7 @@ lxd init
 ```
 ## Instalar el sistema operativo
 ```shell
-lxc launch ubuntu:22.04 ubuntu-container --vm
+lxc launch ubuntu:22.04 ubuntu-vm --vm
 ```
 ## Ejecutar el sistema operativo ubuntu
 ```shell
