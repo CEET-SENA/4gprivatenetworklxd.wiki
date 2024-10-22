@@ -124,6 +124,14 @@ PING google.com (172.217.172.14) 56(84) bytes of data.
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=1 ttl=118 time=4.01 ms
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=2 ttl=118 time=4.52 ms
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=3 ttl=118 time=4.00 ms
+root@ubuntu-container:~# route -n
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         192.168.23.1    0.0.0.0         UG    0      0        0 enp5s0
+0.0.0.0         192.168.23.1    0.0.0.0         UG    100    0        0 enp5s0
+172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0
+192.168.23.0    0.0.0.0         255.255.255.0   U     0      0        0 enp5s0
+192.168.23.1    0.0.0.0         255.255.255.255 UH    100    0        0 enp5s0
 
 ```
 ## Revisar las redes que utiliza LXD
