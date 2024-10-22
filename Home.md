@@ -84,6 +84,9 @@ network:
       nameservers:
           addresses: [8.8.8.8, 8.8.4.4]
 ```
+```shell
+sudo netplan apply
+```
 ## Revisar las redes que utiliza LXD
 
 ## Revisar los volumenes 
