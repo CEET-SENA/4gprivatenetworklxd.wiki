@@ -28,6 +28,11 @@ snap install lxd
 ```shell
 lxd init
 ```
+## Asignar Memoria RAM, numero de procesadores y disco duro para evitar problemas de compilacion
+```shell
+lxc profile set default limits.cpu=6 limits.memory=8GB
+lxc config device override ubuntu-vm root size=200GiB
+```
 ## Instalar el sistema operativo
 ```shell
 lxc launch ubuntu:22.04 ubuntu-vm --vm
@@ -45,7 +50,7 @@ lxc exec ubuntu-vm -- bash
 ```shell
 lxc image list
 ```
-## Ampliar la dimension del disco duro del LXD
+## Ampliar la dimension del disco duro del LXD dentro del host
 
 ```shell
 df -lh
@@ -59,7 +64,6 @@ tmpfs            50M   12M   39M  24% /run/lxd_agent
 /dev/sda15      105M  6.1M   99M   6% /boot/efi
 ```
 ```shell
-growpart /dev/sda   15
 lxc config device override ubuntu-vm root size=200GiB
 ```
 ## Habilitar ip estatica asignada desde el router al cual se conecta el host
