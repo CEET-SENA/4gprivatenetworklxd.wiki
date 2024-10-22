@@ -46,8 +46,7 @@ lxc exec ubuntu-vm -- bash
 nano /etc/netplan/99_config.yaml
 ```
 
-```shell
-  GNU nano 6.2                                                                             /etc/netplan/99_config.yaml                                                                                      
+```shell                                                                                   
 network:
   version: 2
   renderer: networkd
@@ -68,8 +67,23 @@ sudo netplan apply
 ```
 ## Configurar red en la maquina virtual
 ```shell
-
-
+lxc exec ubuntu-container -- bash
+nano /etc/netplan/99_config.yaml
+```
+```shell
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp5s0:
+      addresses:
+        - 192.168.23.20/24
+      routes:
+        - to: default
+          via: 192.168.23.1
+      nameservers:
+          addresses: [8.8.8.8, 8.8.4.4]
+```
 ## Revisar las redes que utiliza LXD
 
 ## Revisar los volumenes 
