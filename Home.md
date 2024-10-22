@@ -41,7 +41,7 @@ lxc launch ubuntu:22.04 ubuntu-vm --vm
 ```shell
 lxc exec ubuntu-vm -- bash
 ```
-##Configurar el bridge en el host
+## Configurar el bridge en el host
 ```shell
 nano /etc/netplan/99_config.yaml
 ```
