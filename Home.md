@@ -65,6 +65,34 @@ network:
 ```shell
 sudo netplan apply
 ```
+```shell
+wlo1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.23.54  netmask 255.255.255.0  broadcast 192.168.23.255
+        inet6 fe80::7aec:a387:84fb:113d  prefixlen 64  scopeid 0x20<link>
+        ether b4:6b:fc:da:bb:4b  txqueuelen 1000  (Ethernet)
+        RX packets 10993  bytes 6856633 (6.8 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 7974  bytes 2499476 (2.4 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+eno2: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.23.219  netmask 255.255.255.0  broadcast 192.168.23.255
+        ether d8:9e:f3:8f:78:31  txqueuelen 1000  (Ethernet)
+        RX packets 3719  bytes 1215101 (1.2 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2516  bytes 260903 (260.9 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 20  memory 0xd1300000-d1320000  
+lxdbr0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.23.165  netmask 255.255.255.0  broadcast 192.168.23.255
+        inet6 fd42:a130:e548:e45:216:3eff:fe4b:540a  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::216:3eff:fe4b:540a  prefixlen 64  scopeid 0x20<link>
+        ether 00:16:3e:4b:54:0a  txqueuelen 1000  (Ethernet)
+        RX packets 2251  bytes 768388 (768.3 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1011  bytes 92360 (92.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+
 ## Configurar red en la maquina virtual
 ```shell
 lxc exec ubuntu-container -- bash
