@@ -66,6 +66,7 @@ network:
 sudo netplan apply
 ```
 ```shell
+lfarizav@aio1:~$ ifconfig
 wlo1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.23.54  netmask 255.255.255.0  broadcast 192.168.23.255
         inet6 fe80::7aec:a387:84fb:113d  prefixlen 64  scopeid 0x20<link>
