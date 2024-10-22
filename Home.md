@@ -33,15 +33,43 @@ lxd init
 lxc profile set default limits.cpu=6 limits.memory=8GB
 lxc config device override ubuntu-vm root size=200GiB
 ```
-## Instalar el sistema operativo
+## Instalar el sistema operativo Ubuntu 22.04
 ```shell
 lxc launch ubuntu:22.04 ubuntu-vm --vm
 ```
 ## Ejecutar el sistema operativo ubuntu
 ```shell
 lxc exec ubuntu-vm -- bash
-
 ```
+##Configurar el bridge en el host
+```shell
+nano /etc/netplan/99_config.yaml
+```
+
+```shell
+  GNU nano 6.2                                                                             /etc/netplan/99_config.yaml                                                                                      
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    eno2:
+      dhcp4: no
+      addresses:
+        - 192.168.23.219/24
+      gateway4: 192.168.23.1
+  bridges:
+    lxdbr0:
+      dhcp4: yes
+      interfaces:
+        - eno2
+```
+```shell
+sudo netplan apply
+```
+## Configurar red en la maquina virtual
+```shell
+
+
 ## Revisar las redes que utiliza LXD
 
 ## Revisar los volumenes 
