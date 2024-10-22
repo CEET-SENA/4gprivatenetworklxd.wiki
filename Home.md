@@ -81,7 +81,7 @@ network:
           addresses: [8.8.8.8, 8.8.4.4]
 ```
 ## Habilitar usb en LXD
-En el host ejecutar el siguiente comando
+En el host ejecutar el siguiente comando en el host
 ```shell
 lsusb
 Bus 002 Device 005: ID 2500:0020 Ettus Research LLC USRP B210
@@ -93,7 +93,7 @@ Bus 001 Device 002: ID 2a4b:0400 EMULEX Corporation Pilot4 Integrated Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 ```
-Una vez determinamos nuestro usb objetivo, en este caso sera el puerto usb que controla la USRP de Ettus Research
+Una vez determinamos nuestro usb objetivo, en este caso sera el puerto usb que controla la USRP de Ettus Research ejecutamos el siguiente comando en el host
 ```shell
 lxc config device add ubuntu-vm flashdrive usb vendorid=2500 productid=0020
 ```
