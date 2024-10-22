@@ -87,6 +87,7 @@ network:
 ```shell
 sudo netplan apply
 ```
+En este punto nuestra maquina virtual asigno la IP 192.168.23.20 y puede comunicarse con la red del host y tiene acceso a internet
 ## Revisar las redes que utiliza LXD
 
 ## Revisar los volumenes 
