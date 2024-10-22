@@ -24,6 +24,10 @@ Para la instlacion de LXD debemos ejecutar los siguiente comandos:
 ```shell
 snap install lxd
 ```
+## Actualizar la version de LXD
+```shell
+sudo snap refresh lxd --channel=latest/stable
+```
 ## Correr LXD
 ```shell
 lxd init
