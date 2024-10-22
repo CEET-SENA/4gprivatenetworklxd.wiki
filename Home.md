@@ -88,6 +88,44 @@ network:
 sudo netplan apply
 ```
 En este punto nuestra maquina virtual asigno la IP 192.168.23.20 y puede comunicarse con la red del host y tiene acceso a internet
+## Validar que la maquina virtual tiene ip y accede a internet
+```shell
+root@ubuntu-container:~# ifconfig
+docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 172.17.0.1  netmask 255.255.0.0  broadcast 172.17.255.255
+        ether 02:42:ac:53:8e:00  txqueuelen 0  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+enp5s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.23.20  netmask 255.255.255.0  broadcast 192.168.23.255
+        inet6 fd42:a130:e548:e45:216:3eff:feb3:37de  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::216:3eff:feb3:37de  prefixlen 64  scopeid 0x20<link>
+        ether 00:16:3e:b3:37:de  txqueuelen 1000  (Ethernet)
+        RX packets 951  bytes 91673 (91.6 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 253  bytes 17840 (17.8 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 133  bytes 10674 (10.6 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 133  bytes 10674 (10.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+```shell
+root@ubuntu-container:~# ping google.com
+PING google.com (172.217.172.14) 56(84) bytes of data.
+64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=1 ttl=118 time=4.01 ms
+64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=2 ttl=118 time=4.52 ms
+64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=3 ttl=118 time=4.00 ms
+
+```
 ## Revisar las redes que utiliza LXD
 
 ## Revisar los volumenes 
