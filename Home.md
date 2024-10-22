@@ -96,7 +96,7 @@ lxdbr0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 
 ## Configurar red en la maquina virtual
 ```shell
-lxc exec ubuntu-container -- bash
+lxc exec ubuntu-vm -- bash
 nano /etc/netplan/99_config.yaml
 ```
 ```shell
@@ -119,7 +119,7 @@ sudo netplan apply
 En este punto nuestra maquina virtual asigno la IP 192.168.23.20 y puede comunicarse con la red del host y tiene acceso a internet
 ## Validar que la maquina virtual tiene ip y accede a internet
 ```shell
-root@ubuntu-container:~# ifconfig
+root@ubuntu-vm:~# ifconfig
 docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         inet 172.17.0.1  netmask 255.255.0.0  broadcast 172.17.255.255
         ether 02:42:ac:53:8e:00  txqueuelen 0  (Ethernet)
@@ -148,12 +148,12 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 ```
 ```shell
-root@ubuntu-container:~# ping google.com
+root@ubuntu-vm:~# ping google.com
 PING google.com (172.217.172.14) 56(84) bytes of data.
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=1 ttl=118 time=4.01 ms
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=2 ttl=118 time=4.52 ms
 64 bytes from bog02s09-in-f14.1e100.net (172.217.172.14): icmp_seq=3 ttl=118 time=4.00 ms
-root@ubuntu-container:~# route -n
+root@ubuntu-vm:~# route -n
 Kernel IP routing table
 Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 0.0.0.0         192.168.23.1    0.0.0.0         UG    0      0        0 enp5s0
